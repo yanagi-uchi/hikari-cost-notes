@@ -1,0 +1,208 @@
+[
+ {
+  "id": "nuro-h",
+  "name": "NURO 光",
+  "plan": "NURO 光(H)プラン（戸建て）",
+  "billing": "monthly",
+  "tax": "税込",
+  "initial_fee": 3300,
+  "monthly_fee": 6050,
+  "course_fee": null,
+  "term_months": null,
+  "term_label": null,
+  "total_months": 36,
+  "contract": {
+   "min_term_months": 36,
+   "cancel_fee": 3643,
+   "installment": "基本工事費55,000円を36回分割（1か月目1,555円、2〜36か月目1,527円）。割引特典を適用した場合は同じ月に同額が割り引かれ、36か月目まで使うと工事費の負担は差し引きでなくなる（割引特典を適用しない場合・途中で解約した場合は残りの分割額を支払う）",
+   "installment_balance": {
+    "name": "基本工事費",
+    "amount": 55000,
+    "months": 36
+   },
+   "discounts": [
+    {
+     "name": "2年割",
+     "amount": 2070,
+     "when": "monthly",
+     "months": 24,
+     "conditions": "最大額。適用の条件は公式ページで確認"
+    }
+   ],
+   "auto_renew": {
+    "free_window_months": null
+   },
+   "unknown_required_fees": [
+    "ブロードバンドユニバーサルサービス料"
+   ]
+  },
+  "missing": [
+   "ブロードバンドユニバーサルサービス料（金額は未取得）",
+   "この期間で解約したときの解約金（不明）"
+  ],
+  "extra_fees": [],
+  "conditions": "提供エリアと住宅タイプ（戸建て）の確認が必要。ホームゲートウェイ（月550円）は2年割の適用時は24か月目まで0円。口座振替は別途手数料",
+  "campaign": null,
+  "source_url": "https://www.nuro.jp/",
+  "checked_at": "2026-12-06T03:36:41+09:00",
+  "valid_until": "2026-12-20"
+ },
+ {
+  "id": "nuro-m",
+  "name": "NURO 光",
+  "plan": "NURO 光(M)プラン（マンション）",
+  "billing": "monthly",
+  "tax": "税込",
+  "initial_fee": 3300,
+  "monthly_fee": 5720,
+  "course_fee": null,
+  "term_months": null,
+  "term_label": null,
+  "total_months": 36,
+  "contract": {
+   "min_term_months": 36,
+   "cancel_fee": 2653,
+   "installment": "基本工事費55,000円を36回分割（1か月目1,555円、2〜36か月目1,527円）。割引特典を適用した場合は同じ月に同額が割り引かれ、36か月目まで使うと工事費の負担は差し引きでなくなる（割引特典を適用しない場合・途中で解約した場合は残りの分割額を支払う）",
+   "installment_balance": {
+    "name": "基本工事費",
+    "amount": 55000,
+    "months": 36
+   },
+   "discounts": [
+    {
+     "name": "2年割",
+     "amount": 2740,
+     "when": "monthly",
+     "months": 24,
+     "conditions": "最大額。適用の条件は公式ページで確認"
+    }
+   ],
+   "auto_renew": {
+    "free_window_months": null
+   },
+   "unknown_required_fees": [
+    "ブロードバンドユニバーサルサービス料"
+   ]
+  },
+  "missing": [
+   "ブロードバンドユニバーサルサービス料（金額は未取得）",
+   "この期間で解約したときの解約金（不明）"
+  ],
+  "extra_fees": [],
+  "conditions": "提供エリアと住宅タイプ（マンション）の確認が必要。ホームゲートウェイ（月550円）は2年割の適用時は24か月目まで0円。口座振替は別途手数料",
+  "campaign": null,
+  "source_url": "https://www.nuro.jp/",
+  "checked_at": "2026-12-06T03:36:41+09:00",
+  "valid_until": "2026-12-20"
+ },
+ {
+  "id": "sb-family",
+  "name": "SoftBank 光",
+  "plan": "SoftBank 光＋ ファミリー（1ギガ・2年自動更新プラン）",
+  "billing": "monthly",
+  "tax": "税込",
+  "initial_fee": 4950,
+  "monthly_fee": 6050,
+  "course_fee": null,
+  "term_months": null,
+  "term_label": null,
+  "total_months": 24,
+  "contract": {
+   "min_term_months": 24,
+   "cancel_fee": 6050,
+   "installment": "開通工事費 一括47,520円、または24回払い 1,980円/月",
+   "auto_renew": {
+    "free_window_months": 3
+   },
+   "unknown_required_fees": [
+    "BBユニバーサルサービス料"
+   ]
+  },
+  "missing": [
+   "BBユニバーサルサービス料（金額は未取得）"
+  ],
+  "extra_fees": [
+   {
+    "name": "開通工事費（立ち会いあり）",
+    "amount": 47520,
+    "when": "once"
+   }
+  ],
+  "conditions": "開通工事費は立ち会いありの場合（立ち会いなし・転用などは金額が違う）。工事費の割引キャンペーンの条件は公式ページで確認（総額には含めていません）。解除料の根拠（公式ページの文）: 「契約期間満了月の当月・翌月・翌々月以外で解約された場合、解約時の契約プラン・回線タイプに応じた割引前の月額利用料金相当額の解除料が必要」。ファミリーの割引前の月額は6,050円なので、解除料 6,050円は この規定からの計算値。2026-12-06 時点で公式ページに「現在、お電話からの受付を一時停止しています」と表示",
+  "campaign": null,
+  "source_url": "https://www.softbank.jp/internet/sbhikari/price/",
+  "checked_at": "2026-12-06T03:36:41+09:00",
+  "valid_until": "2026-12-20"
+ },
+ {
+  "id": "sb-mansion",
+  "name": "SoftBank 光",
+  "plan": "SoftBank 光＋ マンション（1ギガ・2年自動更新プラン）",
+  "billing": "monthly",
+  "tax": "税込",
+  "initial_fee": 4950,
+  "monthly_fee": 4510,
+  "course_fee": null,
+  "term_months": null,
+  "term_label": null,
+  "total_months": 24,
+  "contract": {
+   "min_term_months": 24,
+   "cancel_fee": 4510,
+   "installment": "開通工事費 一括47,520円、または24回払い 1,980円/月",
+   "auto_renew": {
+    "free_window_months": 3
+   },
+   "unknown_required_fees": [
+    "BBユニバーサルサービス料"
+   ]
+  },
+  "missing": [
+   "BBユニバーサルサービス料（金額は未取得）"
+  ],
+  "extra_fees": [
+   {
+    "name": "開通工事費（立ち会いあり）",
+    "amount": 47520,
+    "when": "once"
+   }
+  ],
+  "conditions": "開通工事費は立ち会いありの場合（建物の設備で金額が違う）。工事費の割引キャンペーンの条件は公式ページで確認（総額には含めていません）。解除料は「料金プランに応じた解除料（月額料金相当額）」（公式ページの記載）による。解除料の根拠（公式ページの文）: 「契約期間満了月の当月・翌月・翌々月以外で解約された場合、解約時の契約プラン・回線タイプに応じた割引前の月額利用料金相当額の解除料が必要」。マンションの割引前の月額は4,510円なので、解除料 4,510円は この規定からの計算値（ページにある「解除料(6,050 円)」は SoftBank 光+ 1ギガ・戸建ての例で、マンションの金額ではない）。2026-12-06 時点で公式ページに「現在、お電話からの受付を一時停止しています」と表示",
+  "campaign": null,
+  "source_url": "https://www.softbank.jp/internet/sbhikari/price/",
+  "checked_at": "2026-12-06T03:36:41+09:00",
+  "valid_until": "2026-12-20"
+ },
+ {
+  "id": "home5g",
+  "name": "home 5G",
+  "plan": "home 5G プラン",
+  "billing": "monthly",
+  "tax": "税込",
+  "initial_fee": 4950,
+  "monthly_fee": 5280,
+  "course_fee": null,
+  "term_months": null,
+  "term_label": null,
+  "total_months": 24,
+  "contract": {
+   "min_term_months": null,
+   "cancel_fee": null,
+   "unknown_required_fees": [
+    "home 5G 対応端末（ホームルーター）の代金",
+    "ブロードバンドユニバーサルサービス料"
+   ]
+  },
+  "missing": [
+   "home 5G 対応端末（ホームルーター）の代金（金額は未取得）",
+   "ブロードバンドユニバーサルサービス料（金額は未取得）",
+   "この期間で解約したときの解約金（不明）"
+  ],
+  "extra_fees": [],
+  "conditions": "工事不要。端末（ホームルーター）の代金は別。契約事務手数料はドコモオンラインショップでは無料。5Gエリア内・登録した住所でだけ使える",
+  "campaign": null,
+  "source_url": "https://www.docomo.ne.jp/home_5g/charge/",
+  "checked_at": "2026-12-06T03:36:41+09:00",
+  "valid_until": "2026-12-20"
+ }
+]

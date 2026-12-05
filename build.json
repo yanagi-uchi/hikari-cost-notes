@@ -1,0 +1,188 @@
+{
+ "articles": {
+  "hikari-001": {
+   "cited": [
+    "docomo",
+    "sb",
+    "biglobe-top",
+    "sb",
+    "sb",
+    "biglobe-price",
+    "nuro",
+    "au-1g",
+    "docomo",
+    "sb",
+    "nuro",
+    "docomo",
+    "docomo",
+    "docomo",
+    "docomo",
+    "nuro",
+    "nuro",
+    "nuro",
+    "nuro",
+    "sb",
+    "sb",
+    "sb",
+    "sb",
+    "au-1g",
+    "au-1g",
+    "au-faq",
+    "au-1g",
+    "au-1g",
+    "biglobe-price",
+    "biglobe-price",
+    "biglobe-price",
+    "biglobe-price",
+    "docomo",
+    "docomo",
+    "docomo",
+    "nuro",
+    "nuro",
+    "nuro",
+    "nuro",
+    "sb",
+    "sb",
+    "sb",
+    "sb",
+    "sb",
+    "au-faq",
+    "au-faq",
+    "au-1g",
+    "au-1g",
+    "au-1g",
+    "au-faq",
+    "biglobe-price",
+    "biglobe-price",
+    "biglobe-top",
+    "nuro",
+    "sb",
+    "nuro",
+    "sb",
+    "nuro",
+    "sb",
+    "docomo",
+    "sb",
+    "nuro",
+    "nuro",
+    "nuro",
+    "sb",
+    "nuro",
+    "nuro",
+    "nuro",
+    "sb",
+    "sb",
+    "nuro",
+    "nuro",
+    "sb",
+    "nuro",
+    "docomo",
+    "docomo",
+    "nuro",
+    "nuro",
+    "nuro",
+    "sb",
+    "sb",
+    "au-1g",
+    "au-1g",
+    "biglobe-price",
+    "docomo",
+    "sb",
+    "biglobe-price",
+    "au-1g",
+    "nuro",
+    "docomo",
+    "au-1g",
+    "nuro",
+    "au-1g"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "softbank-hikari",
+     "NONE"
+    ],
+    [
+     "docomo-hikari",
+     "NONE"
+    ],
+    [
+     "au-hikari",
+     "NONE"
+    ],
+    [
+     "biglobe-hikari",
+     "NONE"
+    ],
+    [
+     "nuro-hikari",
+     "NONE"
+    ],
+    [
+     "softbank-hikari",
+     "NONE"
+    ],
+    [
+     "docomo-hikari",
+     "NONE"
+    ],
+    [
+     "au-hikari",
+     "NONE"
+    ],
+    [
+     "biglobe-hikari",
+     "NONE"
+    ]
+   ],
+   "path": "a/hikari-total-cost-36m/index.html",
+   "sources": [
+    "docomo",
+    "nuro",
+    "sb",
+    "au-1g",
+    "au-faq",
+    "biglobe-price",
+    "biglobe-top"
+   ],
+   "url_path": "a/hikari-total-cost-36m/"
+  }
+ },
+ "base_url": "https://yanagi-uchi.github.io/hikari-cost-notes",
+ "build_id": "80cf4b5feea33cd3",
+ "env": "PUBLIC",
+ "files": {
+  ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "404.html": "c54bcf1809ead726aaf568cdd35bc9439c8c6f500be12585f582102bdf196abc",
+  "a/hikari-total-cost-36m/index.html": "0a3f7627fcd21e02c312e546939c0a84618be7bbbe8d94281f992dd35f60d890",
+  "about/index.html": "fb3d863572ba7facbbb7c78a491b5cbc1be2e598284a71bce670fef173a73f55",
+  "ad-policy/index.html": "e7014c6b442b390eb64078b1a88e620b4e801fb015e449c43519e940d285f03c",
+  "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
+  "assets/prices.json": "ca88ca2b41fff054f6eaf0bb42f6b0c086b112e38269c9d40e0df317569fd1cf",
+  "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
+  "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
+  "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
+  "changelog/index.html": "0f3c9554cc6e69e4adb1f69e389e91981921f8f5dcd0520e26801e6176eb1d66",
+  "index.html": "62b047341e7b69432d18c7bb0970e1643c113c3d7ee678f888bbbf3fd3b6e280",
+  "privacy/index.html": "3c8e29185ce32b38eae76a8ca9c862e1d5b2a001ebf715ff3111d39d1e61d2f7",
+  "robots.txt": "73c2a0102beba5c4b6791c53c7f29d724f99b94d68578df47ecc4a9bc48c8972",
+  "sitemap.xml": "639c494e0e24996c344dd644dcce0c16cf6d246815fa3226101c81c9b05043e9",
+  "tools/total-cost/index.html": "00d4862215ad28dd05f5d56760faee44eb541fff1f6e907863dce6bbd98a7ed9"
+ },
+ "prices": {
+  "current": [
+   "home5g",
+   "nuro-h",
+   "nuro-m",
+   "sb-family",
+   "sb-mansion"
+  ],
+  "hidden": [],
+  "next_expiry": "2026-12-20"
+ },
+ "schema": "affiliate-desk-build/1",
+ "site_id": "hikari",
+ "tools": [
+  "tools/total-cost/index.html"
+ ]
+}

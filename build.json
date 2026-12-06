@@ -149,25 +149,25 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/hikari-cost-notes",
- "build_id": "7be5940eb58a903a",
+ "build_id": "cd6e49113d8957ff",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "404.html": "c0e1c429b3f503241d2cc128d26fb3eba05e42a35bcb27753eee5fc13bf3da76",
-  "a/hikari-total-cost-36m/index.html": "48e3f1a245e3809cbe5dfe20b41ec3e5aca682452939d569100795d17e51ce57",
-  "about/index.html": "30f3cca300fb34216ef7141ed2e4bd32bdd080d8395e95b637b6310843de3bb7",
-  "ad-policy/index.html": "d1cbdf067fd9d531b6d7cd3bb666848609b3a8221ad325dcb2eaaac9a0bdce94",
+  "404.html": "e758ded0891c5412196893e80062ddc763893ee510dcf3a1248e5bf28fcb5021",
+  "a/hikari-total-cost-36m/index.html": "8cdfaa1c3f1cd6d7f119b00233ba92427737e2e221f8523aa9638b4ee6d184c9",
+  "about/index.html": "1db6939f15f098c51d9d7933c7a5f14f27370a942653016b80a5a527ad86baad",
+  "ad-policy/index.html": "52ba7c75da4b9feb8d4e88c45396eabd9dc3496616d93209ceff33c183665a01",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/prices.json": "ca88ca2b41fff054f6eaf0bb42f6b0c086b112e38269c9d40e0df317569fd1cf",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
-  "changelog/index.html": "5f3862214c3e61976dd47a7fe01bb14aa2c4d07166be694a367dc46af25a812b",
-  "index.html": "7ca7f253f287ef374026ad22029a296c6decd1d5345194c1ebb8ed867d18e358",
-  "privacy/index.html": "a353d94c53bd1929c4c56f001345edf15618a8e55b68bad65530c853143b80af",
+  "changelog/index.html": "7a49e7e2b60b815f8ae79e19ed4d294b45a5a2d40f00df5d39f1c5c4d9043b64",
+  "index.html": "1cb3476fb33a3c13c9810b9dffc559097b9748a6f30499df71834384d6b5173e",
+  "privacy/index.html": "f1b08ec137c92ffe71d95c5af7f69c70bf25c5761f8e150be90907b5c55baf8c",
   "robots.txt": "73c2a0102beba5c4b6791c53c7f29d724f99b94d68578df47ecc4a9bc48c8972",
   "sitemap.xml": "639c494e0e24996c344dd644dcce0c16cf6d246815fa3226101c81c9b05043e9",
-  "tools/total-cost/index.html": "4347acb9801b5ef1608c83c43dacd0c6ee5350a22425edea4035dafd53439fd5"
+  "tools/total-cost/index.html": "6f161732942530d8b9bb44938fe84c4dee56c4cbcc2cac6e352a25afd1bd0993"
  },
  "prices": {
   "current": [

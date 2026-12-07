@@ -149,16 +149,16 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/hikari-cost-notes",
- "build_id": "43094feb776eab5a",
+ "build_id": "d1342281c892bc7e",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "f0bd884c341f0c565b26afb4140dd1d6f1b7ad1a4af9fa5705320ee1789a6c61",
-  "a/hikari-total-cost-36m/index.html": "0370f95ad890ce8ac2f7d5e2a4a51b731c005f3902c7e18e3295853ff3fb47e1",
+  "a/hikari-total-cost-36m/index.html": "e6c6766efa62f577b71b0dc48eedd7185d253bed09276eddb4f8ab0195123f07",
   "about/index.html": "28d75365bd1d5926ac699a273950fc5acdcb0e82999ec10860698da13c94ede2",
   "ad-policy/index.html": "1df7e4663966efd0d5fc5ee8e3d585feaad38ffe8911f376fb3596d802b42985",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "3f9a97a0ac5d7f552d6a96e9f990fd45d3905dd34289a2efb6d3f33c092f229f",
+  "assets/prices.json": "9610c41ae6a4c8224896caf6c7ca275b2a95d5f520a727f9fe6ba729eae6696e",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
@@ -167,7 +167,7 @@
   "privacy/index.html": "043270721765941449883633b82ae98d7b21e96e6284edacfbd60fa07e74c267",
   "robots.txt": "73c2a0102beba5c4b6791c53c7f29d724f99b94d68578df47ecc4a9bc48c8972",
   "sitemap.xml": "639c494e0e24996c344dd644dcce0c16cf6d246815fa3226101c81c9b05043e9",
-  "tools/total-cost/index.html": "473b7f8bf355b822be73e110510bafbe4f68b9b15e30a060d275024aaaeb29bd"
+  "tools/total-cost/index.html": "e8fe6c078f44f703de7f48ca246d646f998668837f02b97578c04a0a09198772"
  },
  "prices": {
   "current": [
@@ -178,7 +178,7 @@
    "sb-mansion"
   ],
   "hidden": [],
-  "next_expiry": "2026-12-21"
+  "next_expiry": "2026-12-22"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "hikari",

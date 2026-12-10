@@ -280,17 +280,17 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/hikari-cost-notes",
- "build_id": "72b1c1ae1ef10139",
+ "build_id": "56364bd8900750fd",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "f0bd884c341f0c565b26afb4140dd1d6f1b7ad1a4af9fa5705320ee1789a6c61",
-  "a/hikari-cancel-rules/index.html": "ce10ac02dfed00e14833e10fddd64f4fb19585291842fe8814eb8108ee4557ff",
-  "a/hikari-total-cost-36m/index.html": "78121121bc1972878071dbd6fe32f03717a09ea91d56d951637f652fc81843c1",
+  "a/hikari-cancel-rules/index.html": "b4c9968300308a859bae76e9558326e05882fd94d6819b90d9cda3ffbe417eca",
+  "a/hikari-total-cost-36m/index.html": "529cafba366415e85f41a164cb8466806513b625de89ba9b512f30418b6f4e11",
   "about/index.html": "28d75365bd1d5926ac699a273950fc5acdcb0e82999ec10860698da13c94ede2",
   "ad-policy/index.html": "1df7e4663966efd0d5fc5ee8e3d585feaad38ffe8911f376fb3596d802b42985",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "98e6a6279418aab1550fa8c2d9803dcd322907edbbf764012c4a46f54e48d4a6",
+  "assets/prices.json": "bbaa8546ea78e9eb9016d3a4d570034c0e52050af5b61cff7c2ded470b42a7b2",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
@@ -299,7 +299,7 @@
   "privacy/index.html": "043270721765941449883633b82ae98d7b21e96e6284edacfbd60fa07e74c267",
   "robots.txt": "73c2a0102beba5c4b6791c53c7f29d724f99b94d68578df47ecc4a9bc48c8972",
   "sitemap.xml": "64347493b933cb27a1b01d2720bed26df385a9b652ef3becb69fe088ffd1f32a",
-  "tools/total-cost/index.html": "eca50d4812cf24f29778269eff8fcdaafb26ee8a4da6a3e814067e3c5ec0bc0a"
+  "tools/total-cost/index.html": "1e2cf5c5e8363ae6e67134563f8f6e2cb46fdad90874f5ea4c7c0153a8a01809"
  },
  "prices": {
   "current": [
@@ -310,7 +310,7 @@
    "sb-mansion"
   ],
   "hidden": [],
-  "next_expiry": "2026-12-24"
+  "next_expiry": "2026-12-25"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "hikari",

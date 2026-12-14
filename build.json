@@ -423,18 +423,18 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/hikari-cost-notes",
- "build_id": "bcde36f5c34b9a11",
+ "build_id": "6f93e32c54a7e476",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "f0bd884c341f0c565b26afb4140dd1d6f1b7ad1a4af9fa5705320ee1789a6c61",
-  "a/hikari-cancel-rules/index.html": "910d4abca6913ff0725b67befeb4aa9c452eec54c96ad4e4ec712f85cf30c8c0",
-  "a/hikari-total-cost-36m/index.html": "fee6438e6e74bd834abece022bd8ac06cc12b4f6a9db8316d50e8ffa0a5d31f4",
-  "a/home-router-vs-fiber/index.html": "ee777926c837a767f00e6428d8af2a7daf30b422de9f3823706a1eaf1acd2e94",
+  "a/hikari-cancel-rules/index.html": "268a6f70f07f789b904591e9e1147b58a1190ac7511d013d2c7d3607587d8aa9",
+  "a/hikari-total-cost-36m/index.html": "51422f1d13625f0d65ae3eeed5095339d7c4a5c264c055a65fa0196a6772381c",
+  "a/home-router-vs-fiber/index.html": "a5d284f488eb133f58b9c1e14357455fea95f96b06c79eda1b886f91d4f53094",
   "about/index.html": "28d75365bd1d5926ac699a273950fc5acdcb0e82999ec10860698da13c94ede2",
   "ad-policy/index.html": "1df7e4663966efd0d5fc5ee8e3d585feaad38ffe8911f376fb3596d802b42985",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "77582fc0474d1b1dd3abca60952f3cdf7750544fb4369ed4d991d15bf665d20d",
+  "assets/prices.json": "8183e65c4f498dd97566b110b770915c8b5c3b31850e42fba418958443f67d5f",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
@@ -443,7 +443,7 @@
   "privacy/index.html": "043270721765941449883633b82ae98d7b21e96e6284edacfbd60fa07e74c267",
   "robots.txt": "73c2a0102beba5c4b6791c53c7f29d724f99b94d68578df47ecc4a9bc48c8972",
   "sitemap.xml": "866e91de3b1e4d75475313f4027403ed19a680c3922b764f91c0009f67d32701",
-  "tools/total-cost/index.html": "98ecfbf205eeda44f4db09b1f5b6ac999e84c6a6e110fad72d026b3fb086b0c4"
+  "tools/total-cost/index.html": "30da7e4ea74aa5e719bbd0ae0f4cff7bbc3cdb1ea3c7b3e363125d4b8a7cb431"
  },
  "prices": {
   "current": [
@@ -454,7 +454,7 @@
    "sb-mansion"
   ],
   "hidden": [],
-  "next_expiry": "2026-12-28"
+  "next_expiry": "2026-12-29"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "hikari",

@@ -785,21 +785,21 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/hikari-cost-notes",
- "build_id": "09c459d956770606",
+ "build_id": "71c853500e636249",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "f0bd884c341f0c565b26afb4140dd1d6f1b7ad1a4af9fa5705320ee1789a6c61",
-  "a/hikari-10g-speed-spec-calc/index.html": "8a1ad5ae4f1dac1e4d7f0ea2e392c7ce19a1112035d2805058e2c3a034b03ba7",
-  "a/hikari-cancel-rules/index.html": "88ea8663af9c7d2859d589224d049a5619218f6d343e57be4a07fa8241ae0067",
-  "a/hikari-norikae-tenyo-jigyosha-henko-calc/index.html": "1f08f49f4f77ecb8c3095626632794294174e036842a5e094570b4ea4aeec9cf",
-  "a/hikari-total-cost-36m/index.html": "4cdc28a6114a2646939d339ebe8c63f84df4faadc5ab4414ba7878c1a565b23b",
-  "a/home-router-hikari-hikaku-nuro-home5g/index.html": "f978060901b230fe77340f3d01670f6758805439855010d58b973cb902b27cf5",
-  "a/home-router-vs-fiber/index.html": "cad986accc519f0792030c1a5b0a4cb6424752a62753ea21938eb99d3417d10a",
+  "a/hikari-10g-speed-spec-calc/index.html": "4d2068e54dfcdbcc88bdf01d7a376a76dff208b0a73d963e04c25cb321264e9c",
+  "a/hikari-cancel-rules/index.html": "b11faa75002e1676609062fe16d0ceb6ce3d4c68f37c10adac4fd94d291a0191",
+  "a/hikari-norikae-tenyo-jigyosha-henko-calc/index.html": "6a5955b13766bb2b2085e7d35ee46cabf6f3a4438bd41fd0eace980cd9079921",
+  "a/hikari-total-cost-36m/index.html": "9ee7a10d02db7b404e72fad2b2e4adb2a274bef5e1f9f5d5989e115805632b4e",
+  "a/home-router-hikari-hikaku-nuro-home5g/index.html": "dc7db79163dd3a96814676003fc6c5dea2b69fa561f69786696f81e2f7513fb0",
+  "a/home-router-vs-fiber/index.html": "1c3ed4c068ba94a14d04374b6e64646a18d57fc1d77eef48856d355cf305dcec",
   "about/index.html": "28d75365bd1d5926ac699a273950fc5acdcb0e82999ec10860698da13c94ede2",
   "ad-policy/index.html": "1df7e4663966efd0d5fc5ee8e3d585feaad38ffe8911f376fb3596d802b42985",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "c1ed08581f5e318c680d8b6b8ecd7c080dfb4cb1d5b82d78d00367b6e6a6c157",
+  "assets/prices.json": "794cf700fdbe250175953ba5746982c5f38fb2acefa9f459c3cfacd51ce2e272",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
@@ -808,7 +808,7 @@
   "privacy/index.html": "043270721765941449883633b82ae98d7b21e96e6284edacfbd60fa07e74c267",
   "robots.txt": "73c2a0102beba5c4b6791c53c7f29d724f99b94d68578df47ecc4a9bc48c8972",
   "sitemap.xml": "300e41c3bcdc2a9dfabef9702feec11726392bc9f739ce115e125fe33d91018e",
-  "tools/total-cost/index.html": "faac36c75f2869285943fb9d37852e1b4616c4b97cad7200890683974b18c750"
+  "tools/total-cost/index.html": "0bb50a3754442850327a87e259ca7fee364aa24297dada62d7315e12cec54770"
  },
  "prices": {
   "current": [
@@ -819,7 +819,7 @@
    "sb-mansion"
   ],
   "hidden": [],
-  "next_expiry": "2027-01-03"
+  "next_expiry": "2027-01-04"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "hikari",

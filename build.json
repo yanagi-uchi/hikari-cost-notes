@@ -874,7 +874,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/hikari-cost-notes",
- "build_id": "9cec94c8f7f8739f",
+ "build_id": "2cf154e35aa364a4",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -898,7 +898,7 @@
   "privacy/index.html": "043270721765941449883633b82ae98d7b21e96e6284edacfbd60fa07e74c267",
   "robots.txt": "73c2a0102beba5c4b6791c53c7f29d724f99b94d68578df47ecc4a9bc48c8972",
   "sitemap.xml": "6639fd76c2028f9964073035bb0f833da0d8cfc5fb99d95b10b78223cae1c8b1",
-  "tools/total-cost/index.html": "0bb50a3754442850327a87e259ca7fee364aa24297dada62d7315e12cec54770"
+  "tools/total-cost/index.html": "ef80bfb488c1bc439bcf5fc7ebbf284e543867bd0f77872700d86fdd48d3971d"
  },
  "prices": {
   "current": [

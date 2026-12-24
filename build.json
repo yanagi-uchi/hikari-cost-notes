@@ -871,21 +871,161 @@
     "docomo"
    ],
    "url_path": "a/hikari-hikaku-uwanose-ritsu-calc/"
+  },
+  "hikari-008": {
+   "cited": [
+    "docomo",
+    "docomo-kaitei",
+    "nuro",
+    "sb",
+    "au-1g",
+    "au-kaitei",
+    "biglobe-price",
+    "nuro",
+    "sb",
+    "nuro",
+    "docomo",
+    "docomo-kaitei",
+    "nuro",
+    "sb",
+    "au-1g",
+    "au-kaitei",
+    "biglobe-price",
+    "docomo",
+    "docomo-koji",
+    "docomo",
+    "nuro",
+    "nuro",
+    "nuro",
+    "sb",
+    "sb",
+    "sb",
+    "au-1g",
+    "au-1g",
+    "au-1g",
+    "biglobe-price",
+    "biglobe-price",
+    "biglobe-price",
+    "docomo",
+    "sb",
+    "nuro",
+    "au-1g",
+    "biglobe-price",
+    "nuro",
+    "au-1g",
+    "docomo-kaitei",
+    "au-kaitei",
+    "au-1g",
+    "au-kaitei",
+    "nuro",
+    "docomo",
+    "biglobe-price",
+    "nuro",
+    "au-1g",
+    "biglobe-price",
+    "docomo-koji",
+    "docomo-kaitei",
+    "docomo-koji",
+    "nuro",
+    "nuro",
+    "sb",
+    "sb",
+    "au-tokuten",
+    "au-tokuten",
+    "biglobe-price",
+    "biglobe-price",
+    "au-tokuten",
+    "docomo-koji",
+    "docomo-kaitei",
+    "docomo-koji",
+    "docomo-koji",
+    "au-1g",
+    "au-tokuten",
+    "au-shoki",
+    "au-shoki",
+    "au-shoki",
+    "au-1g",
+    "au-shoki",
+    "docomo-koji",
+    "nuro",
+    "nuro",
+    "sb",
+    "au-1g",
+    "au-shoki"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "docomo-hikari",
+     "NONE"
+    ],
+    [
+     "nuro-hikari",
+     "NONE"
+    ],
+    [
+     "softbank-hikari",
+     "NONE"
+    ],
+    [
+     "au-hikari",
+     "NONE"
+    ],
+    [
+     "biglobe-hikari",
+     "NONE"
+    ],
+    [
+     "docomo-hikari",
+     "NONE"
+    ],
+    [
+     "nuro-hikari",
+     "NONE"
+    ],
+    [
+     "softbank-hikari",
+     "NONE"
+    ],
+    [
+     "au-hikari",
+     "NONE"
+    ],
+    [
+     "biglobe-hikari",
+     "NONE"
+    ]
+   ],
+   "path": "a/hikari-5sha-3nen-kyotsu-tani-calc/index.html",
+   "sources": [
+    "docomo",
+    "docomo-kaitei",
+    "docomo-koji",
+    "nuro",
+    "sb",
+    "au-1g",
+    "au-kaitei",
+    "au-tokuten",
+    "au-shoki",
+    "biglobe-price"
+   ],
+   "url_path": "a/hikari-5sha-3nen-kyotsu-tani-calc/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/hikari-cost-notes",
- "build_id": "7e7016ee3be3548f",
+ "build_id": "5acf83d2c2878cd8",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "f0bd884c341f0c565b26afb4140dd1d6f1b7ad1a4af9fa5705320ee1789a6c61",
-  "a/hikari-10g-speed-spec-calc/index.html": "a08a302cc22207a4e25e366537c3ad6ebc138f8f522677efb2eca0ecf42426dd",
-  "a/hikari-cancel-rules/index.html": "7ace29ff8ba208e91b3df9e1f7efe586f7839032575d018afc4a891c9fbf56f7",
-  "a/hikari-hikaku-uwanose-ritsu-calc/index.html": "209c2cb3d5aeed3461c587cec6ab2e3e931a9e1c4189d2bde8b452df5e3beda7",
-  "a/hikari-norikae-tenyo-jigyosha-henko-calc/index.html": "8972929c15313a5b91a83eb510ae02b8dd4bdc7e48b4fcf5b54e54eaf2fa2ef6",
-  "a/hikari-total-cost-36m/index.html": "9d692436095c4ff1d288a02bce8a78d758b9a437534ee19dacaad7680a3ff15f",
-  "a/home-router-hikari-hikaku-nuro-home5g/index.html": "a56b0850f1b3d3f11801d400badefbb6dca6f9febd851bf5e84ce18071b041a3",
-  "a/home-router-vs-fiber/index.html": "8e8b0bd70822c6f5566a33831cafbee46ba01e3e569d2198dcdbcdc24884df68",
+  "a/hikari-10g-speed-spec-calc/index.html": "52eed5a81e1f3fa8aca1653d12a13d0d489029892d0137c2ed04edbf183dd985",
+  "a/hikari-5sha-3nen-kyotsu-tani-calc/index.html": "6d1534bedf2c08a50c5239f42c6fcad0a9f146eac2e8c54f8f6c692a2056bdc8",
+  "a/hikari-cancel-rules/index.html": "bffcf2c512d9f4912b812865ac917097a5f87542a52c36b0bb0c406ca15056a7",
+  "a/hikari-hikaku-uwanose-ritsu-calc/index.html": "a0a47422e6ace9ffae7061365f123f44e8b4d098320abc5179228f78c2458bd3",
+  "a/hikari-norikae-tenyo-jigyosha-henko-calc/index.html": "a1be6c3d9e7c58c99c72229a79432b47f5b48db8385262502ba480f406df0a41",
+  "a/hikari-total-cost-36m/index.html": "ee02b1a1f9a07f97ed542c3bc0bf1184cb58c226ed7eebaafe1342588beebc38",
+  "a/home-router-hikari-hikaku-nuro-home5g/index.html": "463388293f63a0c4823999df3437b4d140a086471a94532f8b814282bfbfb308",
+  "a/home-router-vs-fiber/index.html": "a69125ae253e0e4231611265036553d2042495ab1eb38bbc0fdc9161dd55f2f2",
   "about/index.html": "28d75365bd1d5926ac699a273950fc5acdcb0e82999ec10860698da13c94ede2",
   "ad-policy/index.html": "1df7e4663966efd0d5fc5ee8e3d585feaad38ffe8911f376fb3596d802b42985",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
@@ -893,12 +1033,12 @@
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
-  "changelog/index.html": "4a612a8760aeb48f22365994694c952b1fc07550ed185e74a224843f83827781",
-  "index.html": "74643a46a00a95970b5f6e47bedaa4821e5f892337a6648eafb1a60b70329dec",
+  "changelog/index.html": "01ab5dfe6b0ef54d2ecb2f2a4a169a3ba4b3358cb70ba9b80e325cb016844bc3",
+  "index.html": "7e877b216f0b9b29cba36545eb5cc04a73d8d539548b3fc09f41f794de7af2e1",
   "privacy/index.html": "043270721765941449883633b82ae98d7b21e96e6284edacfbd60fa07e74c267",
   "robots.txt": "73c2a0102beba5c4b6791c53c7f29d724f99b94d68578df47ecc4a9bc48c8972",
-  "sitemap.xml": "6639fd76c2028f9964073035bb0f833da0d8cfc5fb99d95b10b78223cae1c8b1",
-  "tools/total-cost/index.html": "4578bf7190a486e3cea4a7f865ad881279a110448289a0d0d8fc2b374e55b1c6"
+  "sitemap.xml": "410a398eea779e3810a43408abb1fc88c78a389efb602aeab8b2a71ab8ab6e62",
+  "tools/total-cost/index.html": "131539423ee85368610f3d3ad5ea700dd8c97a83db74b02d6fc1e7812b9690d5"
  },
  "prices": {
   "current": [

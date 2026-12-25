@@ -1013,23 +1013,23 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/hikari-cost-notes",
- "build_id": "05eb3d684798b200",
+ "build_id": "7c55d0fdce2c3422",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "f0bd884c341f0c565b26afb4140dd1d6f1b7ad1a4af9fa5705320ee1789a6c61",
   "a/hikari-10g-speed-spec-calc/index.html": "52eed5a81e1f3fa8aca1653d12a13d0d489029892d0137c2ed04edbf183dd985",
-  "a/hikari-5sha-3nen-kyotsu-tani-calc/index.html": "30b47bc605fde50330a339ea1ba92e2dff954c18efcc95078c8c404cee00ce68",
-  "a/hikari-cancel-rules/index.html": "8e2008dcdcfedfa150a1f7a73ba1672ad9b4ceac05414c5703043badcff79f7e",
-  "a/hikari-hikaku-uwanose-ritsu-calc/index.html": "b2e1e740763aec087baec19dc718603ae92e1227e36100aa280d4c5ddd5d84c3",
-  "a/hikari-norikae-tenyo-jigyosha-henko-calc/index.html": "dcf344d9d889f69c1b42a18c0587bec733e625a684777acb114154c5ce697e2c",
-  "a/hikari-total-cost-36m/index.html": "92079ad5f01e712e91a01348b12ab2091146389b2b6ff7837a10cd1702ab5696",
-  "a/home-router-hikari-hikaku-nuro-home5g/index.html": "2bcd13b1bafc12e8e901e00bf54076b066e7802495eacfe9c0142c6b4ee08345",
-  "a/home-router-vs-fiber/index.html": "1a18c1c8a63e01ba1f87424c654dd64f73458200cbf010a0c936c96e9554fe7d",
+  "a/hikari-5sha-3nen-kyotsu-tani-calc/index.html": "34c0454838b5396d4e9b1096b461ac6f436e6ed5c998a9e9f0f130772856244e",
+  "a/hikari-cancel-rules/index.html": "5632a3e959569e8aee2faeab3dc0763511dece79a13fc9343a9c6dcd801bf91e",
+  "a/hikari-hikaku-uwanose-ritsu-calc/index.html": "6a9099d12d8734788d6333a9840af2f6c63e0c282e15abd96287e4703374a4a5",
+  "a/hikari-norikae-tenyo-jigyosha-henko-calc/index.html": "2507bc8eed70635b73524f714b4e113705840e271dbd090f3acefec22e78c111",
+  "a/hikari-total-cost-36m/index.html": "b58cd2ea67104ea71ca811a8f1167583f18bd3d98e2ad868a7ba90dcbdd622cd",
+  "a/home-router-hikari-hikaku-nuro-home5g/index.html": "42c9208d4438d48e4d92b4264e64168878c7366850263d62029d72633ac97859",
+  "a/home-router-vs-fiber/index.html": "47607fe99650d2336337e406abc10c52bff09923cb15cb076a52133b6b1dd4a4",
   "about/index.html": "28d75365bd1d5926ac699a273950fc5acdcb0e82999ec10860698da13c94ede2",
   "ad-policy/index.html": "09ea6351afb9539ff0241c2229a87771435560bc8e3598129b677ebe15da31d3",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "597455d532b7bb996035e501bf2b12b6022d7b933df18482d170587a0d39a6ba",
+  "assets/prices.json": "31a8213265951c2930ca32958daa0555219814a3023affa2b0ebe44b631f5370",
   "assets/style.css": "431cd9a4564136e8d0da37fe52adc8bff4a559962ce2d01ffd60acf7bbe6febb",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "assets/tools/total-cost.js": "e522e9c45769fc712a25579587303a911129c2c6dc37747545928d90531e62fa",
@@ -1038,7 +1038,7 @@
   "privacy/index.html": "043270721765941449883633b82ae98d7b21e96e6284edacfbd60fa07e74c267",
   "robots.txt": "73c2a0102beba5c4b6791c53c7f29d724f99b94d68578df47ecc4a9bc48c8972",
   "sitemap.xml": "410a398eea779e3810a43408abb1fc88c78a389efb602aeab8b2a71ab8ab6e62",
-  "tools/total-cost/index.html": "6f20f0b8cdde4306071460bee99fa4a70d00880e43b4ce8b51f4bd057f7de01c"
+  "tools/total-cost/index.html": "3583bebf3318f7ef8812b1f594b12771a9b6a743db1dafb725cda13fa4c444ac"
  },
  "prices": {
   "current": [

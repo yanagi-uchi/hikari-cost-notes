@@ -1010,10 +1010,85 @@
     "biglobe-price"
    ],
    "url_path": "a/hikari-5sha-3nen-kyotsu-tani-calc/"
+  },
+  "hikari-009": {
+   "cited": [
+    "zenko-notice",
+    "docomo",
+    "zenko-notice",
+    "zenko-notice",
+    "docomo",
+    "nuro-biz-faq",
+    "zenko-notice",
+    "docomo",
+    "nuro-biz-faq",
+    "zenko-notice",
+    "docomo",
+    "nuro-biz-faq",
+    "zenko-dorm",
+    "docomo-cancel",
+    "nuro-biz-faq",
+    "zenko-notice",
+    "zenko-dorm",
+    "zenko-notice",
+    "zenko-notice",
+    "docomo-notice",
+    "nuro-biz-faq",
+    "nuro-biz-price",
+    "nuro-biz-terms",
+    "nuro-biz-faq",
+    "docomo",
+    "zenko-notice",
+    "docomo",
+    "docomo",
+    "docomo-cancel",
+    "docomo",
+    "zenko-notice",
+    "zenko-terms",
+    "zenko-terms",
+    "zenko-terms",
+    "zenko-terms",
+    "zenko-terms",
+    "zenko-terms",
+    "zenko-terms",
+    "zenko-notice",
+    "nuro-ic",
+    "zenko-notice",
+    "zenko-notice"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "flets-zenko-dormitory",
+     "NONE"
+    ],
+    [
+     "docomo-hikari",
+     "NONE"
+    ],
+    [
+     "nuro-access-2g",
+     "NONE"
+    ]
+   ],
+   "path": "a/hojin-ryo-hikari-iyakukin-calc/index.html",
+   "sources": [
+    "zenko-notice",
+    "zenko-dorm",
+    "zenko-terms",
+    "docomo",
+    "docomo-cancel",
+    "docomo-notice",
+    "nuro-biz-faq",
+    "nuro-biz-price",
+    "nuro-biz-terms",
+    "nuro-ic"
+   ],
+   "url_path": "a/hojin-ryo-hikari-iyakukin-calc/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/hikari-cost-notes",
- "build_id": "7c55d0fdce2c3422",
+ "build_id": "baa443251d3c7316",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1024,6 +1099,7 @@
   "a/hikari-hikaku-uwanose-ritsu-calc/index.html": "6a9099d12d8734788d6333a9840af2f6c63e0c282e15abd96287e4703374a4a5",
   "a/hikari-norikae-tenyo-jigyosha-henko-calc/index.html": "2507bc8eed70635b73524f714b4e113705840e271dbd090f3acefec22e78c111",
   "a/hikari-total-cost-36m/index.html": "b58cd2ea67104ea71ca811a8f1167583f18bd3d98e2ad868a7ba90dcbdd622cd",
+  "a/hojin-ryo-hikari-iyakukin-calc/index.html": "83402b838baf831cb4822755f6a6d37520b6116eab2f45555c3f7e1203e3a326",
   "a/home-router-hikari-hikaku-nuro-home5g/index.html": "42c9208d4438d48e4d92b4264e64168878c7366850263d62029d72633ac97859",
   "a/home-router-vs-fiber/index.html": "47607fe99650d2336337e406abc10c52bff09923cb15cb076a52133b6b1dd4a4",
   "about/index.html": "28d75365bd1d5926ac699a273950fc5acdcb0e82999ec10860698da13c94ede2",
@@ -1033,11 +1109,11 @@
   "assets/style.css": "431cd9a4564136e8d0da37fe52adc8bff4a559962ce2d01ffd60acf7bbe6febb",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "assets/tools/total-cost.js": "e522e9c45769fc712a25579587303a911129c2c6dc37747545928d90531e62fa",
-  "changelog/index.html": "01ab5dfe6b0ef54d2ecb2f2a4a169a3ba4b3358cb70ba9b80e325cb016844bc3",
-  "index.html": "7e877b216f0b9b29cba36545eb5cc04a73d8d539548b3fc09f41f794de7af2e1",
+  "changelog/index.html": "322ca47e3c660c4025e2d312b99cb6691b1ab9ad9c03b8df4b333173f55dfda7",
+  "index.html": "994051b957f5fb0ec72210d3ccfb2b327ad186997d8a6c4e2b71756a0d59d2e3",
   "privacy/index.html": "043270721765941449883633b82ae98d7b21e96e6284edacfbd60fa07e74c267",
   "robots.txt": "73c2a0102beba5c4b6791c53c7f29d724f99b94d68578df47ecc4a9bc48c8972",
-  "sitemap.xml": "410a398eea779e3810a43408abb1fc88c78a389efb602aeab8b2a71ab8ab6e62",
+  "sitemap.xml": "d1b3c9a94a1ddc21694e4f09f71df87f44b7b567fd65aa44cc21f170ac6c4a33",
   "tools/total-cost/index.html": "3583bebf3318f7ef8812b1f594b12771a9b6a743db1dafb725cda13fa4c444ac"
  },
  "prices": {

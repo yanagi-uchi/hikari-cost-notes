@@ -1088,24 +1088,24 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/hikari-cost-notes",
- "build_id": "baa443251d3c7316",
+ "build_id": "91116745459b0b6b",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "f0bd884c341f0c565b26afb4140dd1d6f1b7ad1a4af9fa5705320ee1789a6c61",
   "a/hikari-10g-speed-spec-calc/index.html": "52eed5a81e1f3fa8aca1653d12a13d0d489029892d0137c2ed04edbf183dd985",
-  "a/hikari-5sha-3nen-kyotsu-tani-calc/index.html": "34c0454838b5396d4e9b1096b461ac6f436e6ed5c998a9e9f0f130772856244e",
-  "a/hikari-cancel-rules/index.html": "5632a3e959569e8aee2faeab3dc0763511dece79a13fc9343a9c6dcd801bf91e",
-  "a/hikari-hikaku-uwanose-ritsu-calc/index.html": "6a9099d12d8734788d6333a9840af2f6c63e0c282e15abd96287e4703374a4a5",
-  "a/hikari-norikae-tenyo-jigyosha-henko-calc/index.html": "2507bc8eed70635b73524f714b4e113705840e271dbd090f3acefec22e78c111",
-  "a/hikari-total-cost-36m/index.html": "b58cd2ea67104ea71ca811a8f1167583f18bd3d98e2ad868a7ba90dcbdd622cd",
+  "a/hikari-5sha-3nen-kyotsu-tani-calc/index.html": "76e70a4ce5f628df397b33a8d13c0d4ab23c5f8351e3716f238f633da254accc",
+  "a/hikari-cancel-rules/index.html": "7a7144314aa0b49593f54497958f4b035232cdf59ca14a7901656d80e7313dc2",
+  "a/hikari-hikaku-uwanose-ritsu-calc/index.html": "bc47bfa2c6ff2d11fd8a18b23d5e870883819d6b55eefd8b748950f1fa3a094d",
+  "a/hikari-norikae-tenyo-jigyosha-henko-calc/index.html": "0955d925407cb27ace9b1c5fef67e257268876cfdf8d2f5e0723161a4f3a0f33",
+  "a/hikari-total-cost-36m/index.html": "6b59b20fe7d6bdffc704da37a1beb0e03052ed396ccd937db987242dc7ccad36",
   "a/hojin-ryo-hikari-iyakukin-calc/index.html": "83402b838baf831cb4822755f6a6d37520b6116eab2f45555c3f7e1203e3a326",
-  "a/home-router-hikari-hikaku-nuro-home5g/index.html": "42c9208d4438d48e4d92b4264e64168878c7366850263d62029d72633ac97859",
-  "a/home-router-vs-fiber/index.html": "47607fe99650d2336337e406abc10c52bff09923cb15cb076a52133b6b1dd4a4",
+  "a/home-router-hikari-hikaku-nuro-home5g/index.html": "5e5a875e9ed5ca06754db5e2191eb51b479ff4b79ace7e95719f55503742a1e2",
+  "a/home-router-vs-fiber/index.html": "5d15511134347aaaab5bca043bbdbb2a43025920c211c8776e976d8fd5ad03b2",
   "about/index.html": "28d75365bd1d5926ac699a273950fc5acdcb0e82999ec10860698da13c94ede2",
   "ad-policy/index.html": "09ea6351afb9539ff0241c2229a87771435560bc8e3598129b677ebe15da31d3",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "31a8213265951c2930ca32958daa0555219814a3023affa2b0ebe44b631f5370",
+  "assets/prices.json": "78a5565b04ddbbe3e701cd60bc13d519ad4dca740fe91910a9f36c5655112408",
   "assets/style.css": "431cd9a4564136e8d0da37fe52adc8bff4a559962ce2d01ffd60acf7bbe6febb",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "assets/tools/total-cost.js": "e522e9c45769fc712a25579587303a911129c2c6dc37747545928d90531e62fa",
@@ -1114,7 +1114,7 @@
   "privacy/index.html": "043270721765941449883633b82ae98d7b21e96e6284edacfbd60fa07e74c267",
   "robots.txt": "73c2a0102beba5c4b6791c53c7f29d724f99b94d68578df47ecc4a9bc48c8972",
   "sitemap.xml": "d1b3c9a94a1ddc21694e4f09f71df87f44b7b567fd65aa44cc21f170ac6c4a33",
-  "tools/total-cost/index.html": "3583bebf3318f7ef8812b1f594b12771a9b6a743db1dafb725cda13fa4c444ac"
+  "tools/total-cost/index.html": "de270a292bab7e1e95dd39cae1c2dfd35059a196335355b6849b18a58c2494ac"
  },
  "prices": {
   "current": [
